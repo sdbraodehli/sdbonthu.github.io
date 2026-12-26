@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of S.D. Bonthu — Engineering, Projects and Plant Operations Leader with 28+ years of FMCG experience.">
+<title>S.D. Bonthu | Engineering & Projects Leader</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--cyan:#28a6b8;--ink:#243447;--muted:#64748b;--pale:#f3f7fb;--white:#fff;--line:#dce5ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;color:var(--navy);letter-spacing:.3px}.brand span{color:var(--blue)}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#42566d}nav a:hover{color:var(--blue)}
+.menu{display:none}
+.hero{background:linear-gradient(120deg,#10243a 0%,#173f65 65%,#1769aa 100%);color:white;padding:88px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff25;border-radius:50%;right:-100px;top:-120px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:45px;align-items:center;position:relative;z-index:1}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;color:#9bd8e7;font-size:12px;font-weight:700}
+h1{font-size:clamp(38px,5.5vw,62px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.5px}
+.hero h2{font-size:clamp(18px,2.4vw,24px);font-weight:500;line-height:1.4;color:#e0edf7;margin:0 0 18px}
+.hero p{color:#d3e0ec;max-width:650px;margin:0 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:700;font-size:14px;background:#fff;color:var(--navy)}.btn.outline{border:1px solid #ffffff80;color:#fff;background:transparent}.btn:hover{transform:translateY(-1px)}
+.profile-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:14px;padding:28px;text-align:center;backdrop-filter:blur(5px)}
+.initials{width:112px;height:112px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d8eef5,#7dbed0);color:#10243a;font-size:36px;font-weight:800;border:5px solid #ffffff50}
+.profile-card strong{display:block;font-size:19px}.profile-card small{color:#d3e0ec}
+.profile-facts{display:flex;justify-content:center;gap:18px;margin-top:22px;padding-top:18px;border-top:1px solid #ffffff35;font-size:12px;color:#e3edf5}
+section{padding:74px 0}.section-alt{background:var(--pale)}.section-head{max-width:720px;margin-bottom:34px}.kicker{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);font-weight:800}.section-head h2{font-size:34px;line-height:1.2;color:var(--navy);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-1px}.stat{padding:24px 18px;background:#fff;border:1px solid var(--line);border-radius:10px}.stat b{display:block;color:var(--blue);font-size:28px;line-height:1.2}.stat span{font-size:13px;color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:42px}.copy p{color:#526477}.highlight-list{display:grid;gap:12px}.highlight{padding:16px 18px;border-left:3px solid var(--cyan);background:#fff;border-radius:0 8px 8px 0}.highlight b{display:block;color:var(--navy)}.highlight span{font-size:13px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:23px;box-shadow:0 5px 18px #17324d08}.card .num{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:1px}.card h3{color:var(--navy);font-size:18px;margin:8px 0}.card p{font-size:14px;color:var(--muted);margin:0}
+.timeline{border-left:2px solid #c8d9e8;margin-left:8px;padding-left:26px;display:grid;gap:26px}.job{position:relative}.job:before{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--blue);left:-33px;top:7px;border:3px solid white;box-shadow:0 0 0 1px var(--blue)}.job h3{margin:0;color:var(--navy)}.job .meta{font-size:13px;color:var(--blue);font-weight:700}.job p{margin:7px 0 0;color:var(--muted);font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:#e7f1f8;color:#214d70;padding:9px 13px;border-radius:5px;font-size:13px;font-weight:700}
+.contact{background:var(--navy);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#c7d5e2}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact-item{padding:20px;border:1px solid #ffffff30;border-radius:9px}.contact-item small{display:block;color:#9bd8e7;text-transform:uppercase;letter-spacing:1px;font-size:11px;font-weight:700}.contact-item a,.contact-item strong{display:block;margin-top:5px;overflow-wrap:anywhere}
+footer{padding:22px 0;background:#0b1b2b;color:#aebdca;font-size:12px;text-align:center}
+@media(max-width:800px){.hero-grid,.two-col{grid-template-columns:1fr}.profile-card{max-width:360px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr 1fr}nav{gap:12px;font-size:12px}}
+@media(max-width:560px){.nav{height:auto;min-height:64px;align-items:flex-start;padding:18px 0;flex-direction:column}nav{flex-wrap:wrap}.hero{padding:60px 0}.cards,.contact-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}section{padding:56px 0}.section-head h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#home">S.D. <span>BONTHU</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <div class="eyebrow">Professional Portfolio</div>
+    <h1>S.D. Bonthu</h1>
+    <h2>Senior Manager – Maintenance & Projects<br>Engineering & Plant Operations Leader</h2>
+    <p>Engineering and manufacturing professional with 28+ years of experience across FMCG, hygiene care, beverages, food, personal care and home care. Ex-Hindustan Unilever; currently associated with RSPL Group.</p>
+    <div class="actions">
+      <a class="btn" href="#contact">Contact Me</a>
+      <a class="btn outline" href="mailto:sdbrao11@gmail.com?subject=Request%20for%20Professional%20Resume">Request My Resume</a>
+    </div>
+  </div>
+  <div class="profile-card">
+    <div class="initials">SDB</div>
+    <strong>Engineering • Projects • Operations</strong>
+    <small>FMCG | Manufacturing | Plant Engineering</small>
+    <div class="profile-facts"><span>28+ Years</span><span>₹550 Cr+ CAPEX</span></div>
+  </div>
+</div></section>
+
+<div class="container stats" aria-label="Career highlights">
+  <div class="stat"><b>28+</b><span>Years of professional experience</span></div>
+  <div class="stat"><b>₹550 Cr+</b><span>CAPEX projects delivered</span></div>
+  <div class="stat"><b>FMCG</b><span>Multi-category manufacturing exposure</span></div>
+  <div class="stat"><b>HUL + RSPL</b><span>Leading manufacturing organisations</span></div>
+</div>
+
+<section id="about"><div class="container two-col">
+  <div class="copy">
+    <div class="section-head"><div class="kicker">About Me</div><h2>Engineering leadership that turns plans into performance.</h2></div>
+    <p>I am a Mechanical Engineering professional with more than 28 years of experience in engineering, projects, maintenance and manufacturing operations. My experience spans greenfield and brownfield project execution, plant engineering, utilities, equipment installation and commissioning, operational reliability and continuous improvement.</p>
+    <p>During my career with Hindustan Unilever and in my current association with RSPL Group, I have worked across diverse FMCG manufacturing environments, partnering with cross-functional teams to deliver safe, reliable and cost-effective operations.</p>
+  </div>
+  <div class="highlight-list">
+    <div class="highlight"><b>Project execution</b><span>Greenfield and brownfield CAPEX, from planning and design coordination through commissioning and handover.</span></div>
+    <div class="highlight"><b>Plant engineering</b><span>Maintenance strategy, utilities, reliability, equipment performance and technical capability building.</span></div>
+    <div class="highlight"><b>Operational excellence</b><span>TPM, OEE improvement, Lean, Kaizen, 5S and loss elimination.</span></div>
+    <div class="highlight"><b>Safety and compliance</b><span>HSE coordination, safe project execution and disciplined engineering practices.</span></div>
+  </div>
+</div></section>
+
+<section class="section-alt" id="experience"><div class="container">
+  <div class="section-head"><div class="kicker">Career Journey</div><h2>Professional Experience</h2><p>Leadership across FMCG manufacturing, project engineering and plant operations.</p></div>
+  <div class="timeline">
+    <div class="job"><h3>RSPL Group</h3><div class="meta">Senior Manager – Maintenance & Projects | Current</div><p>Engineering and project responsibilities across hygiene care manufacturing, including sanitary napkin and diaper plants. Focus areas include machine installation and commissioning, maintenance systems, TPM, safety and plant reliability.</p></div>
+    <div class="job"><h3>Hindustan Unilever Limited (HUL)</h3><div class="meta">Engineering & Projects Leadership | Previous</div><p>Experience across Foods, Home Care, Personal Care, Ice Cream, Beverage and Hygiene Care manufacturing environments, including major greenfield and brownfield capital projects.</p></div>
+    <div class="job"><h3>Other Manufacturing & Project Assignments</h3><div class="meta">Project Engineering and Factory Development</div><p>Experience includes factory infrastructure, process and packaging equipment, utilities, warehouses, installation, commissioning and production support.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="container">
+  <div class="section-head"><div class="kicker">Selected Project Experience</div><h2>Projects & Achievements</h2><p>Representative project experience based on my engineering and manufacturing career.</p></div>
+  <div class="cards">
+    <article class="card"><div class="num">01 / GREENFIELD</div><h3>Large-scale detergent manufacturing facility</h3><p>Led engineering and project execution scope covering plant infrastructure, process facilities, utilities, substation, tank farm, boiler house, packing hall and warehouse.</p></article>
+    <article class="card"><div class="num">02 / CAPACITY ENHANCEMENT</div><h3>HUL detergent plant expansion</h3><p>Project experience includes a major capacity enhancement initiative involving process and plant engineering improvements.</p></article>
+    <article class="card"><div class="num">03 / HYGIENE CARE</div><h3>High-speed sanitary napkin machinery</h3><p>Installation and commissioning of high-speed converting equipment, maintenance training, TPM deployment and safety improvement.</p></article>
+    <article class="card"><div class="num">04 / PACKAGING</div><h3>PE film line project</h3><p>Project execution experience for a PE film line, supporting manufacturing capability and process integration.</p></article>
+    <article class="card"><div class="num">05 / FOOD & BEVERAGE</div><h3>Tea processing and packing facility</h3><p>Factory development scope covering warehouse, substation, tea blending and packing equipment.</p></article>
+    <article class="card"><div class="num">06 / CONTINUOUS IMPROVEMENT</div><h3>Reliability and operational excellence</h3><p>Practical improvements in shutdown execution, equipment reliability, utilities, material handling, OEE and loss reduction.</p></article>
+  </div>
+</div></section>
+
+<section class="section-alt" id="expertise"><div class="container">
+  <div class="section-head"><div class="kicker">Core Competencies</div><h2>Areas of Expertise</h2><p>Cross-functional capabilities developed through project delivery and manufacturing operations.</p></div>
+  <div class="skills">
+    <span class="skill">Greenfield & Brownfield CAPEX</span><span class="skill">Project Management</span><span class="skill">Plant Engineering</span><span class="skill">Maintenance Management</span><span class="skill">Manufacturing Operations</span><span class="skill">Utilities & Infrastructure</span><span class="skill">Installation & Commissioning</span><span class="skill">TPM</span><span class="skill">OEE Improvement</span><span class="skill">Lean Manufacturing</span><span class="skill">Kaizen & 5S</span><span class="skill">HSE / SHE</span><span class="skill">SCADA & Automation</span><span class="skill">Reliability Improvement</span><span class="skill">Vendor & Contractor Management</span><span class="skill">Budgeting & Cost Control</span>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <div class="section-head"><div class="kicker">Let's Connect</div><h2>Open to the right leadership opportunity.</h2><p>For senior opportunities in Projects, Engineering, Maintenance, Manufacturing and Plant Operations, please connect with me.</p></div>
+  <div class="contact-grid">
+    <div class="contact-item"><small>Email</small><a href="mailto:sdbrao11@gmail.com">sdbrao11@gmail.com</a></div>
+    <div class="contact-item"><small>Phone</small><a href="tel:+917522813336">+91 75228 13336</a></div>
+    <div class="contact-item"><small>LinkedIn</small><a href="https://www.linkedin.com/in/sahebrao-bonthu-84540817/" target="_blank" rel="noopener">View LinkedIn Profile ↗</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">© <span id="year">2026</span> S.D. Bonthu. Professional Portfolio.</div></footer>
+</body>
+</html>
